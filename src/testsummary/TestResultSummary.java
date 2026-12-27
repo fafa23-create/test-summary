@@ -1,4 +1,4 @@
-package test_summary;
+package testsummary;
 
 public record TestResultSummary(int okCount, int ngCount, double passRate) {
     // 表示用のメソッドをレコード内に持たせることもできます

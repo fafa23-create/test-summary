@@ -1,4 +1,4 @@
-package test_summary;
+package testsummary;
 
 public class Main {
     public static void main(String[] args) {

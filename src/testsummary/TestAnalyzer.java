@@ -1,4 +1,4 @@
-package test_summary;
+package testsummary;
 
 public class TestAnalyzer {
     public static TestResultSummary summarize(String[] results) {
